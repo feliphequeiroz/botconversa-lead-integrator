@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# Configurações e Segredos
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Excel / Dados
+*.xlsx
+*.csv
+!leads_botconversa_template.xlsx
+
+# IDE / SO
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Backups Locais
+_rascunhos_e_backups/
